@@ -1,0 +1,4 @@
+cohort,stations,prior_minutes,current_minutes,change
+Both,275,7733588,8196263,462675
+"Current only",51,0,1001554,1001554
+"Prior only",8,317974,0,-317974

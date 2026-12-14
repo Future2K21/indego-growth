@@ -1,0 +1,335 @@
+start_station,station_name,prior_minutes,current_minutes,change,cohort
+3447,2nd & Market,0,105335,105335,Current only
+3473,23rd & Market,0,66352,66352,Current only
+3462,20th & Sansom,0,60846,60846,Current only
+3475,Lemon Hill West,0,58632,58632,Current only
+3470,22nd & Spruce,0,52746,52746,Current only
+3452,Columbus & Spring Garden,0,47705,47705,Current only
+3484,Kelly Drive & Sedgley,0,45412,45412,Current only
+3476,Lemon Hill East,0,44573,44573,Current only
+3386,10th & Cuthbert,0,40228,40228,Current only
+3449,6th & S Washington Sq,0,39223,39223,Current only
+3477,17th & Sansom,0,38031,38031,Current only
+3004,Municipal Services Building Plaza,0,37332,37332,Current only
+3041,"Girard Station, MFL",50693,82083,31390,Both
+3466,19th & Fairmount,0,27150,27150,Current only
+3051,23rd & Fairmount,46739,73090,26351,Both
+3454,4th & Lombard,0,26032,26032,Current only
+3442,Kensington & F,0,25550,25550,Current only
+3451,FDR Park,0,24317,24317,Current only
+3469,10th & Phillies,0,23767,23767,Current only
+3478,24th & Sansom,0,22830,22830,Current only
+3480,Wissahickon Transportation Center,0,22818,22818,Current only
+3100,Moyamensing & Tasker,49271,72040,22769,Both
+3059,"Spring Garden Station, BSL",60088,82560,22472,Both
+3434,"Frankford & Columbia, Palmer Park",6097,28512,22415,Both
+3022,Amtrak 30th Street Station,66916,87327,20411,Both
+3489,30th Street Station South,0,20290,20290,Current only
+3371,9th & Arch,32396,51468,19072,Both
+3212,Schuylkill Banks Pergola,100493,117888,17395,Both
+3363,13th & Spruce,47389,64681,17292,Both
+3441,22nd & Hamilton,3189,19932,16743,Both
+3049,Foglietta Plaza,70003,86649,16646,Both
+3012,21st & Catharine,41014,56922,15908,Both
+3426,58th & Kingsessing,0,15594,15594,Current only
+3236,24th & Pennsylvania,21620,36821,15201,Both
+3468,Snyder & Dorrance,0,14778,14778,Current only
+3099,4th & Washington,19542,33803,14261,Both
+3345,5th & Spring Garden,28633,42730,14097,Both
+3017,6th & Berks,15762,29659,13897,Both
+3397,21st & Washington,31728,44363,12635,Both
+3064,"18th & Washington, Chew Playground",32602,44189,11587,Both
+3014,"21st & Winter, Franklin Institute",14069,25586,11517,Both
+3056,Broad & Oxford,31801,43198,11397,Both
+3125,15th & South,41758,52862,11104,Both
+3285,5th & Willow,17260,28118,10858,Both
+3321,20th & Cuthbert,18215,29025,10810,Both
+3010,15th & Spruce,99722,110511,10789,Both
+3299,9th & Lombard,27277,38050,10773,Both
+3021,18th & JFK,49196,59901,10705,Both
+3474,Christian & Hutchinson,0,10691,10691,Current only
+3102,Pennsylvania & Fairmount Perelman Building,63672,74329,10657,Both
+3008,Temple University Station,14140,24773,10633,Both
+3031,13th & Montgomery,28439,39044,10605,Both
+3037,Pennsylvania Convention Center,39888,50131,10243,Both
+3440,Almond & Indiana,3482,13705,10223,Both
+3482,8th & Christian,0,10131,10131,Current only
+3155,7th & Fitzwater,24853,34529,9676,Both
+3334,7th & Dickinson,27782,37381,9599,Both
+3479,Water & Snyder,0,9525,9525,Current only
+3372,24th & Jackson,11852,21338,9486,Both
+3382,Walnut & Rittenhouse,40957,50212,9255,Both
+3399,American & Oxford,19036,28253,9217,Both
+3249,34th & Arch,21981,31087,9106,Both
+3405,Fitzwater & Juniper,11921,20757,8836,Both
+3039,Broad & Girard,19437,27987,8550,Both
+3233,Race & Franklin,0,8514,8514,Current only
+3448,Broad & Christian East,0,8490,8490,Current only
+3430,27th & Girard,18421,26848,8427,Both
+3162,27th & South,31002,39308,8306,Both
+3261,2nd & Brown,30158,38411,8253,Both
+3075,Fairmount & Ridge,30745,38848,8103,Both
+3110,Del. River Trail & Penn St.,40625,48647,8022,Both
+3204,17th & Green,25438,33319,7881,Both
+3156,20th & Market,41198,49015,7817,Both
+3445,Frankford & Crease,0,7806,7806,Current only
+3074,44th & Walnut,37992,45714,7722,Both
+3387,6th & Girard,11169,18839,7670,Both
+3114,22nd & Federal,28080,35707,7627,Both
+3444,23rd & Venango,0,7291,7291,Current only
+3359,17th & Locust,65537,72779,7242,Both
+3362,13th & Locust,56247,63322,7075,Both
+3160,38th & Market,29610,36488,6878,Both
+3460,70th & Elmwood,0,6811,6811,Current only
+3464,53rd & Poplar,0,6779,6779,Current only
+3342,22nd & Spring Garden,21313,28033,6720,Both
+3304,7th & South,46343,52914,6571,Both
+3069,4th & Christian,33985,40539,6554,Both
+3169,2nd & Race,48633,55166,6533,Both
+3209,45th & Baltimore,21971,28493,6522,Both
+3067,"39th & Mt. Vernon, Mantua Haverford Community Center",10972,17483,6511,Both
+3007,"11th & Pine, Kahn Park",44101,50605,6504,Both
+3157,"8th & Mifflin, Bok Building",40931,47432,6501,Both
+3019,6th & Race,16966,23316,6350,Both
+3461,"69th & Guyer, James Finnegan Playground",0,6264,6264,Current only
+3463,Germantown & St Paul,0,6047,6047,Current only
+3277,20th & Berks,15077,21091,6014,Both
+3006,40th & Spruce,36868,42854,5986,Both
+3385,8th & Chestnut,18114,24056,5942,Both
+3346,6th & Chestnut,42151,47974,5823,Both
+3187,20th & Race,22458,28117,5659,Both
+3118,"46th Street Station, MFL",13490,19112,5622,Both
+3459,63rd & Buist,0,5588,5588,Current only
+3029,36th & Sansom,47131,52714,5583,Both
+3361,"18th & Fernon, Aquinas Center",40610,46106,5496,Both
+3301,18th & Walnut,60824,66295,5471,Both
+3251,29th & Tasker,11674,17125,5451,Both
+3455,Moyamensing & Bigler,0,5394,5394,Current only
+3453,60th & Columbia,0,5348,5348,Current only
+3060,Free Library of Philadelphia - Central Library,17578,22834,5256,Both
+3035,Dornsife Center,36441,41653,5212,Both
+3026,2nd & Lombard,51359,56481,5122,Both
+3360,Broad & Reed,30895,35996,5101,Both
+3254,16th & Montgomery,23178,28253,5075,Both
+3322,7th & Passyunk,28305,33209,4904,Both
+3373,11th & Wood,32212,37113,4901,Both
+3393,2nd & George,35583,40472,4889,Both
+3296,16th & Chestnut,71893,76735,4842,Both
+3265,Powelton & Lancaster,12717,17519,4802,Both
+3300,Broad & Cherry,23040,27733,4693,Both
+3413,47th & Lancaster,0,4671,4671,Current only
+3394,Broad & Snyder,17921,22576,4655,Both
+3120,31st & Girard,42883,47526,4643,Both
+3369,Ridge & Ferry,36237,40858,4621,Both
+3150,"15th & Castle, DiSilvestro Playground",27334,31942,4608,Both
+3329,Cresson & Levering,11287,15747,4460,Both
+3164,12th & Passyunk,37475,41855,4380,Both
+3248,24th & Christian,19788,24104,4316,Both
+3018,12th & Filbert,68944,73234,4290,Both
+3388,8th & Brown,4622,8876,4254,Both
+3437,Schuylkill & Wharton,16084,20185,4101,Both
+3428,57th & Diamond,0,4062,4062,Current only
+3443,Terrace & Hermit,0,4033,4033,Current only
+3117,ParkWest Town Center,9662,13674,4012,Both
+3438,"Cedar & Cambria, Cohocksink Recreation Center",9420,13426,4006,Both
+3295,12th & Chestnut,60591,64595,4004,Both
+3465,18th & Pike,0,3975,3975,Current only
+3278,22nd & Sedgley,2941,6914,3973,Both
+3024,"43rd & Chester, Clark Park",23925,27865,3940,Both
+3246,50th & Baltimore,19214,23147,3933,Both
+3072,Front & Carpenter,25829,29602,3773,Both
+3263,43rd & Powelton,11900,15673,3773,Both
+3152,"40th & Baltimore, Trolley Portal",13355,17101,3746,Both
+3427,"Aramingo & Huntingdon, Aramingo Square",5409,9150,3741,Both
+3210,Broad & Diamond,46837,50553,3716,Both
+3400,12th & Walnut,37285,40992,3707,Both
+3446,Overbrook Station,0,3671,3671,Current only
+3314,Front & Queen,20399,24033,3634,Both
+3184,Health Sciences Drive,13527,17090,3563,Both
+3390,"52nd St Station, MFL",6822,10322,3500,Both
+3481,Fairmount & Delaware,0,3378,3378,Current only
+3407,American & Berks,13692,16867,3175,Both
+3032,23rd & South,75904,79074,3170,Both
+3392,30th & Reed,7636,10679,3043,Both
+3318,City Hall South,74231,77072,2841,Both
+3331,Girard & Palmer,18731,21522,2791,Both
+3185,11th & Market,80789,83566,2777,Both
+3354,58th & Spruce,13712,16358,2646,Both
+3338,54th & Cedar,12051,14670,2619,Both
+3055,8th & Market,32717,35324,2607,Both
+3422,JFK Blvd at Schuylkill Yards,11254,13861,2607,Both
+3237,Broad & Oregon,17335,19923,2588,Both
+3020,University City Station,57998,60584,2586,Both
+3307,27th & Clearfield,3250,5793,2543,Both
+3320,Broad & Master,17254,19647,2393,Both
+3053,Point Breeze & Tasker,40326,42708,2382,Both
+3287,49th & Chester,7135,9375,2240,Both
+3486,3rd & Lehigh,0,2190,2190,Current only
+3284,Midvale & Cresson,8872,11031,2159,Both
+3471,65th & Woodland,0,1982,1982,Current only
+3383,"3rd & Wildey, Liberty Lands Park",29313,31284,1971,Both
+3432,"Manayunk & Conarroe, Fairview Park",0,1946,1946,Current only
+3374,26th & Poplar,25943,27883,1940,Both
+3025,11th & Washington,42638,44565,1927,Both
+3356,12th & Normandy,6406,8267,1861,Both
+3211,Corinthian & Poplar,17783,19612,1829,Both
+3472,Bryn Mawr & City Ave,0,1805,1805,Current only
+3483,62nd & Woodland,0,1780,1780,Current only
+3098,10th & Federal,38504,40278,1774,Both
+3241,52nd & Larchwood - Malcolm X Park,15923,17684,1761,Both
+3250,4th & Wood,13055,14678,1623,Both
+3341,York & Trenton,22819,24397,1578,Both
+3408,2nd & Snyder,14360,15929,1569,Both
+3485,13th & Oregon,0,1567,1567,Current only
+3040,17th & Spring Garden,31777,33335,1558,Both
+3188,"Broad & Pattison, BSL",35081,36573,1492,Both
+3310,Oxford & Glenwood,7865,9353,1488,Both
+3404,57th & Master,2283,3691,1408,Both
+3450,53rd & Morse,0,1394,1394,Current only
+3344,56th & Chestnut,8768,10071,1303,Both
+3065,Girard & Hutchinson,6685,7963,1278,Both
+3292,5th & Wolf,19799,20983,1184,Both
+3015,"4th & Walnut, NPS",21141,22314,1173,Both
+3337,6th & Master,16066,17213,1147,Both
+3368,23rd & Master,8869,9921,1052,Both
+3207,34th & Chestnut,35125,36096,971,Both
+3378,4th & Arch,26049,26973,924,Both
+3381,48th & Baltimore,19721,20591,870,Both
+3259,Saunders & Pearl,20185,21022,837,Both
+3068,Broad & Federal,25123,25947,824,Both
+3487,Huntingdon & Fairhill,0,783,783,Current only
+3115,"19th & Girard, PTTI",11398,12164,766,Both
+3245,Broad & Cecil B Moore,33231,33988,757,Both
+3326,M.L.K. Drive - Strawberry Mansion Bridge,18042,18785,743,Both
+3352,Broad & Allegheny,16544,17261,717,Both
+3226,2nd & Norris,8412,9033,621,Both
+3332,32nd & Allegheny,3431,4001,570,Both
+3403,Wynnefield Station,1714,2258,544,Both
+3316,16th & Wolf,18196,18710,514,Both
+3113,Philadelphia Zoo,8885,9382,497,Both
+3078,19th & Market,36451,36942,491,Both
+3106,33rd & Dauphin,7856,8262,406,Both
+3258,52nd & Chestnut,9543,9850,307,Both
+3391,54th & City Ave,5398,5562,164,Both
+3047,"Independence Mall, NPS",41136,41292,156,Both
+3493,Wayne Junction,0,97,97,Current only
+3038,The Children's Hospital of Philadelphia (CHOP),43729,43811,82,Both
+3240,44th & Haverford,2372,2445,73,Both
+3052,9th & Locust,39359,39375,16,Both
+3264,8th & Spruce,33716,33715,-1,Both
+3165,24th & Race SRT,62833,62827,-6,Both
+3266,Water & Mifflin,33046,33040,-6,Both
+3414,54th & Chester,10124,9942,-182,Both
+3303,41st & Chestnut,21543,21326,-217,Both
+3286,6th & Brown,13456,13221,-235,Both
+3376,Thompson & Franklin,9116,8748,-368,Both
+3275,York & Aramingo,21495,21013,-482,Both
+3253,27th & Morris - Vare Recreation Center,10989,10499,-490,Both
+3267,19th & Oregon,13463,12909,-554,Both
+3365,"32nd & Baring, Drexel Park",33251,32635,-616,Both
+3196,25th & Diamond,9535,8906,-629,Both
+3398,4th & Oregon,13633,12998,-635,Both
+3282,10th & Nevada,5833,5134,-699,Both
+3271,53rd & Baltimore,11462,10684,-778,Both
+3370,Pencoyd Bridge,24316,23528,-788,Both
+3276,12th & Fairmount,16739,15877,-862,Both
+3119,42nd & Lancaster,10804,9910,-894,Both
+3409,"7th & Race, Franklin Square",16488,15589,-899,Both
+3197,Broad & Ritner,23304,22357,-947,Both
+3183,15th & Kitty Hawk,14657,13686,-971,Both
+3203,18th & Christian,36740,35748,-992,Both
+3028,4th & Bainbridge,74390,73347,-1043,Both
+3306,28th & Lehigh,3718,2660,-1058,Both
+3279,13th & Mifflin,18716,17624,-1092,Both
+3034,11th & Reed,46217,44934,-1283,Both
+3336,36th & Filbert,24724,23420,-1304,Both
+3350,Broad & Lehigh,16439,15043,-1396,Both
+3112,48th & Spruce,29333,27797,-1536,Both
+3353,"Broad & Ontario, Temple Hospital",11847,10297,-1550,Both
+3096,29th & Dauphin,10715,9140,-1575,Both
+3097,"Berks Station, MFL",25429,23848,-1581,Both
+3235,16th & Callowhill,27972,26385,-1587,Both
+3313,10th & Oregon,13372,11749,-1623,Both
+3410,"51st & Regent, Kingsessing Library",14490,12865,-1625,Both
+3305,22nd & Lehigh,6562,4876,-1686,Both
+3294,18th & Chestnut,52981,51272,-1709,Both
+3111,"Parkside & Belmont, Case Building",15936,14171,-1765,Both
+3297,18th & Vine,28964,27188,-1776,Both
+3327,York & Gaul,9344,7564,-1780,Both
+3086,Broad & Christian,14645,12496,-2149,Both
+3298,42nd & Woodland,6808,4651,-2157,Both
+3268,10th & Oxford,8597,6368,-2229,Both
+3116,Barnes Foundation,35119,32823,-2296,Both
+3243,8th & Diamond,5995,3596,-2399,Both
+3247,47th & Aspen - Lucien Blackwell,8667,6130,-2537,Both
+3315,48th & Woodland,11247,8615,-2632,Both
+3423,"Ridge & Pensdale, Kendrick Recreation Center",6213,3562,-2651,Both
+3077,17th & Girard,25877,23172,-2705,Both
+3325,Cedar & Norris,18309,15576,-2733,Both
+3073,9th & Spring Garden,39484,36673,-2811,Both
+3431,"63rd St Station, MFL",9008,6093,-2915,Both
+3201,16th & Arch,50198,47250,-2948,Both
+3335,Main & Shurs,22945,19774,-3171,Both
+3009,33rd & Market,37152,33941,-3211,Both
+3280,50th & Woodland,9172,5698,-3474,Both
+3351,12th & Cambria,8359,4788,-3571,Both
+3181,Crescent Park,10755,7027,-3728,Both
+3107,33rd & Reservoir,15542,11736,-3806,Both
+3256,23rd & Chestnut,59889,55890,-3999,Both
+3395,12th & Carpenter,14170,10149,-4021,Both
+3389,Grays Ferry & Pemberton,23567,19229,-4338,Both
+3328,Kelly Drive Grandstand,40487,36043,-4444,Both
+3411,57th & Westminster,12225,7756,-4469,Both
+3357,10th & Packer,29349,24850,-4499,Both
+3016,"11th & Poplar, John F. Street Community Center",10363,5852,-4511,Both
+3435,Huntingdon & Collins,16285,11774,-4511,Both
+3033,10th & Chestnut,36875,32290,-4585,Both
+3154,12th & Callowhill,38070,33313,-4757,Both
+3417,Germantown & Huntingdon,9139,4293,-4846,Both
+3412,Cobbs Creek & Florence,7419,2500,-4919,Both
+3088,3rd & Girard,31442,26472,-4970,Both
+3291,Ridge & Heritage,30130,25103,-5027,Both
+3319,Penn Treaty Park,41209,36142,-5067,Both
+3396,21st & Passyunk,21137,15926,-5211,Both
+3200,Ridge & Master,17601,12354,-5247,Both
+3333,18th & JFK Curbside,35818,30380,-5438,Both
+3159,38th & Spruce,38790,33338,-5452,Both
+3272,50th & Haverford,10376,4923,-5453,Both
+3439,"Lehigh & B, Temple Episcopal Hospital",12387,6931,-5456,Both
+3208,34th & Spruce,52386,46814,-5572,Both
+3281,Lindbergh & Wheeler,10048,4391,-5657,Both
+3255,Broad & Chestnut,60433,54750,-5683,Both
+3340,27th & Pennsylvania,35796,29862,-5934,Both
+3093,33rd & Diamond,11371,5288,-6083,Both
+3436,Allegheny & Richmond,16912,10466,-6446,Both
+3158,Broad & Passyunk,26617,20106,-6511,Both
+3418,Broad & Erie,18605,12073,-6532,Both
+3063,17th & Pine,56170,49528,-6642,Both
+3375,"Spring Garden Station, MFL",37228,30223,-7005,Both
+3323,Manayunk Bridge,19528,12210,-7318,Both
+3349,25th & Wharton,30947,23323,-7624,Both
+3066,19th & Lombard,54189,46279,-7910,Both
+3101,11th & South,57416,49412,-8004,Both
+3205,17th & JFK,46791,37968,-8823,Both
+3324,Kelly Drive - Strawberry Mansion Bridge,36529,27228,-9301,Both
+3252,30th & Oakford,25079,15151,-9928,Both
+3123,22nd & Cecil B. Moore,22955,12696,-10259,Both
+3124,Race Street Pier,76864,64647,-12217,Both
+3163,25th & Locust,103250,90250,-13000,Both
+3421,Moyamensing & Ritner,13383,0,-13383,Prior only
+3213,Broad & Carpenter,78381,64391,-13990,Both
+3054,Rodin Museum,64041,49417,-14624,Both
+3057,Philadelphia Museum of Art,117357,101293,-16064,Both
+3104,34th & Mantua,23203,6983,-16220,Both
+3161,30th Street Station East,59037,40078,-18959,Both
+3425,"York-Dauphin Station, MFL",39422,18409,-21013,Both
+3005,"Welcome Park, NPS",61835,34753,-27082,Both
+3062,24th & Sansom,29543,0,-29543,Prior only
+3166,Frankford & Belgrade,37161,6787,-30374,Both
+3238,6th & S Washington Square,42021,8538,-33483,Both
+3347,9th & Race,37222,0,-37222,Prior only
+3058,20th & Fairmount,41200,0,-41200,Prior only
+3182,17th & Sansom,43973,0,-43973,Prior only
+3168,20th & Sansom,48306,0,-48306,Prior only
+3030,Darien & Catharine,50789,0,-50789,Prior only
+3061,23rd & Market,53558,0,-53558,Prior only
